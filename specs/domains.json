@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "description": "Domain-Registry für sevdesk-bridge (Karo-Briefings & Scope-Erkennung).",
+  "domains": {
+    "core": {
+      "name": "sevdesk-bridge Core",
+      "description": "Standard-Domäne für sevdesk-bridge (local_only).",
+      "includes": [
+        "Quellcode, Tests und Konfiguration dieses Repos"
+      ],
+      "excludes": [
+        "Echte Mandanten-/Produktionsdaten",
+        "Cloud-Provider-Anbindungen (local_only: true)"
+      ]
+    }
+  }
+}
